@@ -75,6 +75,7 @@ jobs:
         with:
           name: agent-notify-${{ github.ref_name }}-${{ matrix.goos }}-${{ matrix.goarch }}
           path: "*.tar.gz"
+          retention-days: 3
 
   release:
     needs: build
